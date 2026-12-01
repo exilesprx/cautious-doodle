@@ -1,4 +1,4 @@
-FROM mlocati/php-extension-installer:2.13.2 AS installer
+FROM mlocati/php-extension-installer:2.13.4 AS installer
 FROM php:8.6.0 AS base
 
 
