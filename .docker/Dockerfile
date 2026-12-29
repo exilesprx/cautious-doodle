@@ -1,5 +1,5 @@
 FROM mlocati/php-extension-installer:2.13.4 AS installer
-FROM php:8.6.0 AS base
+FROM php:8.6.1 AS base
 
 
 FROM base AS dev
